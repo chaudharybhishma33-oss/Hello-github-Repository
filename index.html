@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A B AC CARE | AC Services</title>
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+body {
+
+  font-family: Arial, sans-serif;
+
+  background: #f2f7fc;
+
+  color: #17324d;
+
+  line-height: 1.6;
+
+}
+
+header {
+
+  background: #0759a6;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 25px 15px;
+
+}
+
+header h1 {
+
+  font-size: 30px;
+
+}
+
+nav {
+
+  background: #063d70;
+
+  padding: 15px;
+
+  text-align: center;
+
+}
+
+nav a {
+
+  color: white;
+
+  text-decoration: none;
+
+  margin: 0 12px;
+
+  font-weight: bold;
+
+}
+
+.hero {
+
+  background: #dceeff;
+
+  text-align: center;
+
+  padding: 65px 15px;
+
+}
+
+.hero h2 {
+
+  font-size: 34px;
+
+  color: #063d70;
+
+  margin-bottom: 12px;
+
+}
+
+.btn {
+
+  display: inline-block;
+
+  background: #0875d1;
+
+  color: white;
+
+  padding: 13px 22px;
+
+  border: none;
+
+  border-radius: 7px;
+
+  text-decoration: none;
+
+  cursor: pointer;
+
+  font-size: 16px;
+
+  margin-top: 12px;
+
+}
+
+section {
+
+  padding: 40px 18px;
+
+  text-align: center;
+
+}
+
+section h2 {
+
+  margin-bottom: 25px;
+
+}
+
+.services {
+
+  display: grid;
+
+  grid-template-columns:
+
+    repeat(auto-fit, minmax(180px, 1fr));
+
+  gap: 18px;
+
+  max-width: 1000px;
+
+  margin: auto;
+
+}
+
+.service {
+
+  background: white;
+
+  padding: 24px;
+
+  border-radius: 12px;
+
+  box-shadow: 0 3px 12px #0001;
+
+}
+
+.service .emoji {
+
+  font-size: 35px;
+
+}
+
+.service h3 {
+
+  margin: 10px 0;
+
+}
+
+.price {
+
+  color: #087c45;
+
+  font-size: 22px;
+
+  font-weight: bold;
+
+}
+
+form {
+
+  background: white;
+
+  max-width: 520px;
+
+  margin: auto;
+
+  padding: 25px;
+
+  border-radius: 12px;
+
+  text-align: left;
+
+  box-shadow: 0 3px 12px #0001;
+
+}
+
+label {
+
+  display: block;
+
+  font-weight: bold;
+
+  margin-top: 12px;
+
+}
+
+input, select, textarea {
+
+  width: 100%;
+
+  padding: 13px;
+
+  margin-top: 7px;
+
+  border: 1px solid #ccd5df;
+
+  border-radius: 7px;
+
+  font-size: 15px;
+
+  font-family: inherit;
+
+}
+
+textarea {
+
+  min-height: 75px;
+
+  resize: vertical;
+
+}
+
+.hidden {
+
+  display: none;
+
+}
+
+#total {
+
+  color: #087c45;
+
+  font-size: 23px;
+
+  font-weight: bold;
+
+}
+
+footer {
+
+  background: #063d70;
+
+  color: white;
+
+  padding: 28px;
+
+  text-align: center;
+
+}
+
+.note {
+
+  color: #666;
+
+  font-size: 13px;
+
+  margin-top: 8px;
+
+}
+
+@media(max-width: 500px) {
+
+  .hero h2 {
+
+    font-size: 26px;
+
+  }
+
+  nav a {
+
+    margin: 5px;
+
+    font-size: 13px;
+
+  }
+
+  form {
+
+    padding: 17px;
+
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <h1>❄ A B AC CARE</h1>
+
+  <p>Your Trusted AC Service Partner</p>
+
+</header>
+
+<nav>
+
+  <a href="#home">Home</a>
+
+  <a href="#services">Services</a>
+
+  <a href="#booking">Booking</a>
+
+</nav>
+
+<div class="hero" id="home">
+
+  <h2>AC Service at Your Doorstep!</h2>
+
+  <p>Professional AC Repair, Cleaning,
+
+     Installation & Maintenance.</p>
+
+  <a href="#booking" class="btn">
+
+    Book Your Service
+
+  </a>
+
+</div>
+
+<section id="services">
+
+<h2>Our AC Services</h2>
+
+<div class="services">
+
+  <div class="service">
+
+    <div class="emoji">❄️</div>
+
+    <h3>AC Repair</h3>
+
+    <p>Professional AC repair services.</p>
+
+  </div>
+
+  <div class="service">
+
+    <div class="emoji">🧹</div>
+
+    <h3>AC Cleaning</h3>
+
+    <p>Complete AC cleaning services.</p>
+
+  </div>
+
+  <div class="service">
+
+    <div class="emoji">🔧</div>
+
+    <h3>AC Installation</h3>
+
+    <p>New AC installation services.</p>
+
+  </div>
+
+  <div class="service">
+
+    <div class="emoji">🛠️</div>
+
+    <h3>AC Maintenance</h3>
+
+    <p>Regular AC maintenance services.</p>
+
+  </div>
+
+  <div class="service">
+
+    <div class="emoji">🚚</div>
+
+    <h3>AC Shifting</h3>
+
+    <p>AC removal and shifting to another location.</p>
+
+  </div>
+
+  <div class="service">
+
+    <div class="emoji">🔩</div>
+
+    <h3>AC Piping</h3>
+
+    <p>Copper pipe, electrical wire and fitting.</p>
+
+    <div class="price">₹400 / Feet</div>
+
+    <p>Labour included</p>
+
+  </div>
+
+</div>
+
+</section>
+
+<section id="booking">
+
+<h2>Book Your AC Service</h2>
+
+<form id="bookingForm">
+
+<label>Customer Name</label>
+
+<input id="name" type="text"
+
+placeholder="Enter your full name" required>
+
+<label>Mobile Number</label>
+
+<input id="phone" type="tel"
+
+placeholder="10 digit mobile number"
+
+pattern="[0-9]{10}" required>
+
+<label>Select AC Service</label>
+
+<select id="service" required>
+
+<option value="">Choose Service</option>
+
+<option>AC Repair</option>
+
+<option>AC Cleaning</option>
+
+<option>AC Installation</option>
+
+<option>AC Maintenance</option>
+
+<option>AC Shifting</option>
+
+<option>AC Piping</option>
+
+</select>
+
+<div id="shifting" class="hidden">
+
+<label>Old Address</label>
+
+<textarea id="oldAddress"
+
+placeholder="AC pickup address"></textarea>
+
+<label>New Address</label>
+
+<textarea id="newAddress"
+
+placeholder="New installation address"></textarea>
+
+</div>
+
+<div id="piping" class="hidden">
+
+<label>Pipe Length (Feet)</label>
+
+<input id="feet" type="number"
+
+min="1" step="1"
+
+placeholder="Enter required feet">
+
+<p>Rate: ₹400 per feet</p>
+
+<p>
+
+Estimated Total:
+
+<span id="total">₹0</span>
+
+</p>
+
+<p class="note">
+
+Copper pipe, wire, fitting and labour included.
+
+</p>
+
+</div>
+
+<label>Booking Date</label>
+
+<input id="date" type="date" required>
+
+<label>Your Address / Area</label>
+
+<textarea id="area"
+
+placeholder="Enter your address" required></textarea>
+
+<label>AC Problem Details</label>
+
+<textarea id="problem"
+
+placeholder="Describe your AC problem"></textarea>
+
+<button type="submit" class="btn">
+
+Book on WhatsApp
+
+</button>
+
+<p class="note">
+
+Online payment coming soon.
+
+</p>
+
+</form>
+
+</section>
+
+<footer>
+
+<h2>❄ A B AC CARE</h2>
+
+<p>Your Trusted AC Service Partner</p>
+
+<p>© 2026 A B AC CARE</p>
+
+</footer>
+
+<script>
+
+// BUSINESS WHATSAPP NUMBER
+
+const businessNumber = "919580232231";
+
+const service = document.getElementById("service");
+
+const shifting = document.getElementById("shifting");
+
+const piping = document.getElementById("piping");
+
+const feet = document.getElementById("feet");
+
+const total = document.getElementById("total");
+
+const date = document.getElementById("date");
+
+// Minimum booking date = Today
+
+function getToday() {
+
+  const d = new Date();
+
+  const month = String(d.getMonth()+1).padStart(2,"0");
+
+  const day = String(d.getDate()).padStart(2,"0");
+
+  return d.getFullYear() + "-" + month + "-" + day;
+
+}
+
+date.min = getToday();
+
+// SERVICE SELECTION
+
+service.addEventListener("change", function() {
+
+  const isShifting = service.value === "AC Shifting";
+
+  const isPiping = service.value === "AC Piping";
+
+  shifting.classList.toggle("hidden", !isShifting);
+
+  piping.classList.toggle("hidden", !isPiping);
+
+  document.getElementById("oldAddress").required =
+
+    isShifting;
+
+  document.getElementById("newAddress").required =
+
+    isShifting;
+
+  feet.required = isPiping;
+
+});
+
+// AUTOMATIC PIPING PRICE CALCULATOR
+
+feet.addEventListener("input", function() {
+
+  const length = Number(feet.value);
+
+  if (!Number.isInteger(length) || length < 1) {
+
+    total.textContent = "₹0";
+
+    return;
+
+  }
+
+  total.textContent =
+
+    "₹" + (length * 400).toLocaleString("en-IN");
+
+});
+
+// WHATSAPP BOOKING SYSTEM
+
+document.getElementById("bookingForm")
+
+.addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  const name =
+
+    document.getElementById("name").value.trim();
+
+  const phone =
+
+    document.getElementById("phone").value.trim();
+
+  const selected = service.value;
+
+  const area =
+
+    document.getElementById("area").value.trim();
+
+  const problem =
+
+    document.getElementById("problem").value.trim();
+
+  let message =
+
+    "NEW A B AC CARE BOOKING\n\n" +
+
+    "Customer Name: " + name + "\n" +
+
+    "Mobile: " + phone + "\n" +
+
+    "Service: " + selected + "\n" +
+
+    "Date: " + date.value + "\n" +
+
+    "Address: " + area + "\n";
+
+  // AC SHIFTING DETAILS
+
+  if (selected === "AC Shifting") {
+
+    message +=
+
+      "Old Address: " +
+
+      document.getElementById("oldAddress").value + "\n" +
+
+      "New Address: " +
+
+      document.getElementById("newAddress").value + "\n";
+
+  }
+
+  // AC PIPING DETAILS
+
+  if (selected === "AC Piping") {
+
+    const length = Number(feet.value);
+
+    if (!Number.isInteger(length) || length < 1) {
+
+      alert("Please enter valid pipe length.");
+
+      return;
+
+    }
+
+    message +=
+
+      "Pipe Length: " + length + " Feet\n" +
+
+      "Rate: ₹400 per Feet\n" +
+
+      "Estimated Total: ₹" +
+
+      (length * 400).toLocaleString("en-IN") + "\n";
+
+  }
+
+  message +=
+
+    "Problem Details: " + problem;
+
+  const whatsappURL =
+
+    "https://wa.me/" +
+
+    businessNumber +
+
+    "?text=" +
+
+    encodeURIComponent(message);
+
+  window.open(whatsappURL, "_blank");
+
+});
+
+</script>
+
+</body>
+
+</html>
